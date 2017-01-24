@@ -9,14 +9,16 @@ Lab1
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab1/Documentation/UML%20class%20diagram%20ASE.PNG]]
 
 
+
 * **Board using Zenhub**
 3iterations and 5Tasks
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab1/Documentation/board.PNG]]
 
 
-*** BurnChart**
 
+
+***** BurnChart****
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab1/Documentation/burnchat.PNG]]
 
 
