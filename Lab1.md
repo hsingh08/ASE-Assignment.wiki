@@ -1,5 +1,7 @@
 Name -Harmeet Singh
+
 ID-hsp79@mail.umkc.edu
+
 Lab1 
 
 * **UML Class Diagram -Chat Application**
@@ -8,5 +10,17 @@ Lab1
 
 
 * **Board using Zenhub**
+3iterations and 5Tasks
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab1/Documentation/board.PNG]]
+
+
+*** BurnChart**
+
+[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab1/Documentation/burnchat.PNG]]
+
+
+
+
+
+
