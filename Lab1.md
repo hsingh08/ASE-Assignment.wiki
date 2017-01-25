@@ -11,6 +11,8 @@ Lab1
 
 
 * **Board using Zenhub**
+
+
 3iterations and 5Tasks
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab1/Documentation/board.PNG]]
@@ -25,6 +27,15 @@ Lab1
 * **Screenshot of Remote Repository**
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab1/Documentation/remote.PNG]]
+
+
+
+* **Screenshot of Local Repository**
+
+[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab1/Documentation/local.PNG]]
+
+
+
 
 
 
