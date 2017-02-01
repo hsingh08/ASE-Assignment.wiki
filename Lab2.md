@@ -19,7 +19,7 @@ Lab2
 
 * **Register Page**
 
-[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/Wireframes/Login%20Page.jpg]]
+[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/Wireframes/Registration%20Page.jpg]]
 
 
 * **Web Browser Screenshots**
