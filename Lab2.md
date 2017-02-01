@@ -9,15 +9,15 @@ Lab2
 * **Wireframes Designs using Creately**
 
 
-Welcome Page
+* **Welcome Page**
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/Wireframes/Welcome%20Home%20Page.png]]
 
-Login Button Page
+* **Login Button Page**
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/Wireframes/Login%20Page.jpg]]
 
-Register Page
+* **Register Page**
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/Wireframes/Login%20Page.jpg]]
 
@@ -25,26 +25,37 @@ Register Page
 * **Web Browser Screenshots**
 
 **HomePage**
-[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/HomePage.PNG]]
 
+[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/HomePage.PNG]]
 
 **Login Page**
 
+[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/logged%20in.PNG]]
+
+**Travel Weather Application Page(Harmeet)**
+
+* **Login Page** 
+
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/HTML%20login%20page.PNG]]
 
-Registration Page
+* **Registration Page**
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/Register_Page.PNG]]
 
-Travel Weather Homepage (Harmeet)
+* **SignUp Page**
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/Register_Page.PNG]]
 
-Travel Directions
+* **Home Page**
+
+[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/Travel%20WeatherHome%20page.PNG]]
+
+
+* **Travel Directions**
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/Diection%20Map.PNG]]
 
-Sattelite View
+* **Sattelite View**
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/Sattelite%20View.PNG]]
 
