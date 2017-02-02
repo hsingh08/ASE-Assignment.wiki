@@ -46,7 +46,7 @@ Lab2
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/Register_Page.PNG]]
 
-* **Home Page**
+* **Home Page**(Google Maps Usage)
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/Travel%20WeatherHome%20page.PNG]]
 
