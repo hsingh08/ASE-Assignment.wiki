@@ -59,6 +59,9 @@ Lab2
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/Sattelite%20View.PNG]]
 
+* **Code Checkup Using JSlint**
+[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab%202/Documenattion/jslint.PNG]]
+
 
 Link for Source Code-
 
