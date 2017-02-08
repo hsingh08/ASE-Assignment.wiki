@@ -31,7 +31,7 @@ Facebook Authorization
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab3/Documentation/API.PNG]]
 
-* **Wireframe Design For Good UI**
+* **Basic Wireframe Design For Good UI**
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab3/Documentation/wireframe1.jpg]]
 
