@@ -12,7 +12,7 @@ Lab3
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab3/Documentation/login%20Page.PNG]]
 
-Registration Page
+* **Registration Page**
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab3/Documentation/Registration.PNG]]
 
 Facebook Authorization
@@ -23,7 +23,7 @@ Facebook Authorization
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab3/Documentation/FoursquareAPI.PNG]]
 
- Differnt Querry Inputs
+ **Differnt Querry Inputs**
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab3/Documentation/Zoo%20Search%20Kansas%20City.PNG]]
 
