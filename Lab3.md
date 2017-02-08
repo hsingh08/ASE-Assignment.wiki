@@ -15,7 +15,7 @@ Lab3
 * **Registration Page**
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab3/Documentation/Registration.PNG]]
 
-Facebook Authorization
+Facebook OAuth Login
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab3/Documentation/FacebookLogin.PNG]]
 
 
