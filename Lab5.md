@@ -48,7 +48,7 @@ Following are the output screenshots of the application which are self explanato
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab5/Documentation/zoomin%20adress.png]]
 
-* **Extra Credit **
+* ****_Extra Credit_** **
 
 Connecting the Application with Smart Watch
 
