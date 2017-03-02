@@ -54,14 +54,13 @@ So I have developed the two apps ,In First app I have used android wear, Where t
 
 References:
 
-
-google maps: https://developers.google.com/maps/
-spatial audio: https://developers.google.com/vr/concepts/spatial-audio
 http://hmkcode.com/android-designing-a-login-screen-sign-in-sign-up-screens/
 http://sourcey.com/beautiful-android-login-and-signup-screens-with-material-design/
 http://www.theappguruz.com/blog/android-take-photo-camera-gallery-code-sample
 https://developers.google.com/maps/documentation/android-api/start
 http://stackoverflow.com/questions/3528735/failed-binder-transaction-when-putting-an-bitmap-dynamically-in-a-widget
+google maps: https://developers.google.com/maps/
+spatial audio: https://developers.google.com/vr/concepts/spatial-audio
 Class tutorial
 
 
