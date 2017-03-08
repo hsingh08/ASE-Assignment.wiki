@@ -29,7 +29,11 @@ Following screenshots correspond to web application
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-7/Documentation/register2.PNG]]
 
-Registeration Succesfully Done(Testing)
+* **Registeration Succesfully Done(Testing)**
+
+[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-7/Documentation/Post%20registration.PNG]]
+
+* **Signing in**
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-7/Documentation/h.p%202.PNG]]
 
