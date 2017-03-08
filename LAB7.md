@@ -31,7 +31,7 @@ Following screenshots correspond to web application
 
 Registeration Succesfully Done(Testing)
 
-[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-7/Documentation/Post%20registration.PNG]]
+[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-7/Documentation/h.p%202.PNG]]
 
 * **Current Location** 
 
