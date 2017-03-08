@@ -60,9 +60,6 @@ Following screenshots correspond to Android
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-7/Documentation/Screenshot_20170308-124352.png]]
 
-* **Successfully Login**
-
-[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-7/Documentation/h.p%202.PNG]]
 
 * **Current Location** 
 
