@@ -41,7 +41,7 @@ Following screenshots correspond to web application
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-7/Documentation/Location.PNG]]
 
-* **Marked Up Events **
+* _**Marked Up Events**_
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-7/Documentation/homePageMarkers.jpg]]
 
