@@ -92,6 +92,10 @@ Following image displays the test cases for the given application and their resu
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-7/Documentation/Testcases_image.PNG]]
 
+**Karma Connected**
+
+[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-7/Documentation/karmaTestCases.JPG]]
+
 
 
 
