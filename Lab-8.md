@@ -23,6 +23,20 @@ The main objective of this Lab assignment7 was to create an ionic application. T
 
 Below are the screenshots that describe the flow of the application.
 
+**Firebase Console**
+* **Firebase Account Authorization**-
+
+[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-8/documentation/firebase%20authorization.PNG]]
+
+* **Authorization Account ID's**
+
+[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-8/documentation/authentication.PNG]]
+
+* **Stored Database for the following Accounts **
+
+[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-8/documentation/Firebase.PNG]]
+
+
 **Web application**
 Following screenshots correspond to web application
 
