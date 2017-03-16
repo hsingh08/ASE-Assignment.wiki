@@ -28,7 +28,7 @@ Below are the screenshots that describe the flow of the application.
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-8/documentation/firebase%20authorization.PNG]]
 
-* **Authorization Account ID's**
+* **Authorized Account Login ID's**
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-8/documentation/authentication.PNG]]
 
