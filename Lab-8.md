@@ -17,7 +17,7 @@ Objective :
 
 The main objective of this assignment is use a ngcordova plugin for existing lab assignment 7.
 
-Implemented ngcordova OAuth plugin along with lab assignment 7
+Implemented ngcordova OAuth(Facebook login) plugin along with lab assignment 7
 
 The main objective of this Lab assignment7 was to create an ionic application. This application helps to find the nearby events, concerts and their details including maps. This application uses google places, Geo-location of the user and google maps.By using Geo-location of the user, fetching nearby events and their details.
 
@@ -54,9 +54,11 @@ Following screenshots correspond to Android
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-7/Documentation/Screenshot_20170308-124352.png]]
 
 **Corodova Application**
+
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-8/documentation/OAUTH.PNG]]
 
 **Oauth Implementation** : I have used facebook login for the same.
+
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-8/documentation/facebookLogin.JPG]]
 
 * **Current Location** 
