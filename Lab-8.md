@@ -50,10 +50,8 @@ Following screenshots correspond to Android
 * **Home page of the application**
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-7/Documentation/Screenshot_20170308-124231.png]]
 
-
-[[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-7/Documentation/Screenshot_20170308-124352.png]]
-
 **Corodova Application**
+Used following plugin for corodova application
 
 [[https://github.com/Harmeet0005/ASE-Assignment/blob/master/Lab-8/documentation/OAUTH.PNG]]
 
